@@ -1,0 +1,23 @@
+# Fichiers de cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnement virtuel et configuration locale
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Sécurité : Données sensibles (identifiants)
+config.data
+
+# Données : On ignore tous les CSV sauf le modèle nécessaire au script
+*.csv
+!flyer.csv
+
+# IDE et système
+.vscode/
+.idea/
+.DS_Store

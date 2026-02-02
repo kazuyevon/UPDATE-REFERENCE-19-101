@@ -1,0 +1,4 @@
+# Dépendances nécessaires pour le script de mise à jour des références
+# Utilisation de la bibliothèque requests pour les appels API REST (GET, PUT)
+
+requests
